@@ -72,7 +72,7 @@ google_images_download==2.8.0
 gpytorch==1.4.1
 graphene==2.1.8
 grip==4.5.2
-gunicorn==20.1.0
+gunicorn==23.0.0
 gym==0.18.0
 holoviews==1.14.3
 hyperopt==0.2.5
