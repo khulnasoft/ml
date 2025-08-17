@@ -116,7 +116,7 @@ lightgbm==3.2.1
 lime==0.2.0.1
 line_profiler==3.2.6
 lmdb==1.2.1
-luigi==3.0.3
+luigi==3.6.0
 lxml==4.6.3
 Markdown==3.3.4
 MarkupSafe==2.0.0
