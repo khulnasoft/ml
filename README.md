@@ -1,6 +1,6 @@
 <h1 align="center">
-    <a href="https://github.com/khulnasoft/ml-workspace" title="ML Workspace Home">
-    <img width=50% alt="" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/ml-workspace-logo.png"> </a>
+    <a href="https://github.com/khulnasoft/ml" title="KhulnaSoft ML">
+    <img width=50% alt="" src="https://github.com/khulnasoft/ml/raw/main/docs/images/ml-workspace-logo.png"> </a>
     <br>
 </h1>
 
@@ -21,7 +21,7 @@
   <a href="#getting-started">Getting Started</a> •
   <a href="#features">Features & Screenshots</a> •
   <a href="#support">Support</a> •
-  <a href="https://github.com/khulnasoft/ml-workspace/issues/new?labels=bug&template=01_bug-report.md">Report a Bug</a> •
+  <a href="https://github.com/khulnasoft/ml/issues/new?labels=bug&template=01_bug-report.md">Report a Bug</a> •
   <a href="#faq">FAQ</a> •
   <a href="#known-issues">Known Issues</a> •
   <a href="#contribution">Contribution</a>
@@ -386,9 +386,9 @@ This project is maintained by [Benjamin Räthlein](https://twitter.com/raethlein
 
 | Type                     | Channel                                              |
 | ------------------------ | ------------------------------------------------------ |
-| 🚨&nbsp; **Bug Reports**       | <a href="https://github.com/khulnasoft/ml-workspace/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+sort%3Areactions-%2B1-desc+" title="Open Bug Report"><img src="https://img.shields.io/github/issues/khulnasoft/ml-workspace/bug.svg"></a>                                  |
-| 🎁&nbsp; **Feature Requests**  | <a href="https://github.com/khulnasoft/ml-workspace/issues?q=is%3Aopen+is%3Aissue+label%3Afeature+sort%3Areactions-%2B1-desc" title="Open Feature Request"><img src="https://img.shields.io/github/issues/khulnasoft/ml-workspace/feature.svg?label=feature%20request"></a>                                 |
-| 👩‍💻&nbsp; **Usage Questions**   |  <a href="https://github.com/khulnasoft/ml-workspace/issues?q=is%3Aopen+is%3Aissue+label%3Asupport+sort%3Areactions-%2B1-desc" title="Open Support Request"> <img src="https://img.shields.io/github/issues/khulnasoft/ml-workspace/support.svg?label=support%20request"></a> <a href="https://stackoverflow.com/questions/tagged/khulnasoft" title="Open Question on Stackoverflow"> <img src="https://img.shields.io/badge/stackoverflow-khulnasoft-orange.svg"></a> <a href="https://gitter.im/khulnasoft/ml-workspace" title="Chat on Gitter"><img src="https://badges.gitter.im/khulnasoft/ml-workspace.svg"></a> |
+| 🚨&nbsp; **Bug Reports**       | <a href="https://github.com/khulnasoft/ml/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3Abug+sort%3Areactions-%2B1-desc+" title="Open Bug Report"><img src="https://img.shields.io/github/issues/khulnasoft/ml-workspace/bug.svg"></a>                                  |
+| 🎁&nbsp; **Feature Requests**  | <a href="https://github.com/khulnasoft/ml/issues?q=is%3Aopen+is%3Aissue+label%3Afeature+sort%3Areactions-%2B1-desc" title="Open Feature Request"><img src="https://img.shields.io/github/issues/khulnasoft/ml-workspace/feature.svg?label=feature%20request"></a>                                 |
+| 👩‍💻&nbsp; **Usage Questions**   |  <a href="https://github.com/khulnasoft/ml/issues?q=is%3Aopen+is%3Aissue+label%3Asupport+sort%3Areactions-%2B1-desc" title="Open Support Request"> <img src="https://img.shields.io/github/issues/khulnasoft/ml-workspace/support.svg?label=support%20request"></a> <a href="https://stackoverflow.com/questions/tagged/khulnasoft" title="Open Question on Stackoverflow"> <img src="https://img.shields.io/badge/stackoverflow-khulnasoft-orange.svg"></a> <a href="https://gitter.im/khulnasoft/ml-workspace" title="Chat on Gitter"><img src="https://badges.gitter.im/khulnasoft/ml-workspace.svg"></a> |
 | 📢&nbsp; **Announcements** | <a href="https://gitter.im/khulnasoft/ml-workspace" title="Chat on Gitter"><img src="https://badges.gitter.im/khulnasoft/ml-workspace.svg"></a> <a href="https://khulnasoft.substack.com/subscribe" title="Subscribe for updates"><img src="http://bit.ly/2Md9rxM"></a> <a href="https://twitter.com/khulnasoft" title="KhulnaSoft DevOps on Twitter"><img src="https://img.shields.io/twitter/follow/khulnasoft.svg?style=social&label=Follow"> |
 | ❓&nbsp; **Other Requests** | <a href="mailto:team@khulnasoft.org" title="Email KhulnaSoft DevOps Team"><img src="https://img.shields.io/badge/email-KhulnaSoft DevOps-green?logo=mail.ru&logoColor=white"></a> |
 
@@ -416,7 +416,7 @@ This project is maintained by [Benjamin Räthlein](https://twitter.com/raethlein
 
 The workspace is equipped with a selection of best-in-class open-source development tools to help with the machine learning workflow. Many of these tools can be started from the `Open Tool` menu from Jupyter (the main application of the workspace):
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/open-tools.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/open-tools.png"/>
 
 > _Within your workspace you have **full root & sudo privileges** to install any library or tool you need via terminal (e.g., `pip`, `apt-get`, `conda`, or `npm`). You can find more ways to extend the workspace within the [Extensibility](#extensibility) section_
 
@@ -424,13 +424,13 @@ The workspace is equipped with a selection of best-in-class open-source developm
 
 [Jupyter Notebook](https://jupyter.org/) is a web-based interactive environment for writing and running code. The main building blocks of Jupyter are the file-browser, the notebook editor, and kernels. The file-browser provides an interactive file manager for all notebooks, files, and folders in the `/workspace` directory.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/jupyter-tree.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/jupyter-tree.png"/>
 
 A new notebook can be created by clicking on the `New` drop-down button at the top of the list and selecting the desired language kernel.
 
 > _You can spawn interactive **terminal** instances as well by selecting `New -> Terminal` in the file-browser._
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/jupyter-notebook.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/jupyter-notebook.png"/>
 
 The notebook editor enables users to author documents that include live code, markdown text, shell commands, LaTeX equations, interactive widgets, plots, and images. These notebook documents provide a complete and self-contained record of a computation that can be converted to various formats and shared with others.
 
@@ -444,13 +444,13 @@ The Notebook allows code to be run in a range of different programming languages
 
 This workspace provides an HTTP-based VNC access to the workspace via [noVNC](https://github.com/novnc/noVNC). Thereby, you can access and work within the workspace with a fully-featured desktop GUI. To access this desktop GUI, go to `Open Tool`, select `VNC`, and click the `Connect` button. In the case you are asked for a password, use `vncpassword`.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/desktop-vnc.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/desktop-vnc.png"/>
 
 Once you are connected, you will see a desktop GUI that allows you to install and use full-fledged web-browsers or any other tool that is available for Ubuntu. Within the `Tools` folder on the desktop, you will find a collection of install scripts that makes it straightforward to install some of the most commonly used development tools, such as Atom, PyCharm, R-Runtime, R-Studio, or Postman (just double-click on the script).
 
 **Clipboard:** If you want to share the clipboard between your machine and the workspace, you can use the copy-paste functionality as described below:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/desktop-vnc-clipboard.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/desktop-vnc-clipboard.png"/>
 
 > 💡 _**Long-running tasks:** Use the desktop GUI for long-running Jupyter executions. By running notebooks from the browser of your workspace desktop GUI, all output will be synchronized to the notebook even if you have disconnected your browser from the notebook._
 
@@ -458,17 +458,17 @@ Once you are connected, you will see a desktop GUI that allows you to install an
 
 [Visual Studio Code](https://github.com/microsoft/vscode) (`Open Tool -> VS Code`) is an open-source lightweight but powerful code editor with built-in support for a variety of languages and a rich ecosystem of extensions. It combines the simplicity of a source code editor with powerful developer tooling, like IntelliSense code completion and debugging. The workspace integrates VS Code as a web-based application accessible through the browser-based on the awesome [code-server](https://github.com/cdr/code-server) project. It allows you to customize every feature to your liking and install any number of third-party extensions.
 
-<p align="center"><img src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/vs-code.png"/></p>
+<p align="center"><img src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/vs-code.png"/></p>
 
 The workspace also provides a VS Code integration into Jupyter allowing you to open a VS Code instance for any selected folder, as shown below:
 
-<p align="center"><img src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/vs-code-open.png"/></p>
+<p align="center"><img src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/vs-code-open.png"/></p>
 
 ### JupyterLab
 
 [JupyterLab](https://github.com/jupyterlab/jupyterlab) (`Open Tool -> JupyterLab`) is the next-generation user interface for Project Jupyter. It offers all the familiar building blocks of the classic Jupyter Notebook (notebook, terminal, text editor, file browser, rich outputs, etc.) in a flexible and powerful user interface. This JupyterLab instance comes pre-installed with a few helpful extensions such as a the [jupyterlab-toc](https://github.com/jupyterlab/jupyterlab-toc), [jupyterlab-git](https://github.com/jupyterlab/jupyterlab-git), and [juptyterlab-tensorboard](https://github.com/chaoleili/jupyterlab_tensorboard).
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/jupyterlab.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/jupyterlab.png"/>
 
 ### Git Integration
 
@@ -478,17 +478,17 @@ Version control is a crucial aspect of productive collaboration. To make this pr
 
 For cloning repositories via `https`, we recommend to navigate to the desired root folder and to click on the `git` button as shown below:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/git-open.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/git-open.png"/>
 
 This might ask for some required settings and, subsequently, opens [ungit](https://github.com/FredrikNoren/ungit), a web-based Git client with a clean and intuitive UI that makes it convenient to sync your code artifacts. Within ungit, you can clone any repository. If authentication is required, you will get asked for your credentials.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/git-ungit-credentials.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/git-ungit-credentials.png"/>
 
 #### Push, Pull, Merge, and Other Git Actions
 
 To commit and push a single notebook to a remote Git repository, we recommend to use the Git plugin integrated into Jupyter, as shown below:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/git-push-notebook.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/git-push-notebook.png"/>
 
 For more advanced Git operations, we recommend to use [ungit](https://github.com/FredrikNoren/ungit). With ungit, you can do most of the common git actions such as push, pull, merge, branch, tag, checkout, and many more.
 
@@ -496,11 +496,11 @@ For more advanced Git operations, we recommend to use [ungit](https://github.com
 
 Jupyter notebooks are great, but they often are huge files, with a very specific JSON file format. To enable seamless diffing and merging via Git this workspace is pre-installed with [nbdime](https://github.com/jupyter/nbdime). Nbdime understands the structure of notebook documents and, therefore, automatically makes intelligent decisions when diffing and merging notebooks. In the case you have merge conflicts, nbdime will make sure that the notebook is still readable by Jupyter, as shown below:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/git-nbdime-merging.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/git-nbdime-merging.png"/>
 
 Furthermore, the workspace comes pre-installed with [jupytext](https://github.com/mwouts/jupytext), a Jupyter plugin that reads and writes notebooks as plain text files. This allows you to open, edit, and run scripts or markdown files (e.g., `.py`, `.md`) as notebooks within Jupyter. In the following screenshot, we have opened a markdown file via Jupyter:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/git-jupytext.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/git-jupytext.png"/>
 
 In combination with Git, jupytext enables a clear diff history and easy merging of version conflicts. With both of those tools, collaborating on Jupyter notebooks with Git becomes straightforward.
 
@@ -508,11 +508,11 @@ In combination with Git, jupytext enables a clear diff history and easy merging 
 
 The workspace has a feature to share any file or folder with anyone via a token-protected link. To share data via a link, select any file or folder from the Jupyter directory tree and click on the share button as shown in the following screenshot:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/file-sharing-open.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/file-sharing-open.png"/>
 
 This will generate a unique link protected via a token that gives anyone with the link access to view and download the selected data via the [Filebrowser](https://github.com/filebrowser/filebrowser) UI:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/file-sharing-filebrowser.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/file-sharing-filebrowser.png"/>
 
 To deactivate or manage (e.g., provide edit permissions) shared links, open the Filebrowser via `Open Tool -> Filebrowser` and select `Settings->User Management`.
 
@@ -520,7 +520,7 @@ To deactivate or manage (e.g., provide edit permissions) shared links, open the 
 
 It is possible to securely access any workspace internal port by selecting `Open Tool -> Access Port`. With this feature, you are able to access a REST API or web application running inside the workspace directly with your browser. The feature enables developers  to build, run, test, and debug REST APIs or web applications directly from the workspace.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/access-port.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/access-port.png"/>
 
 If you want to use an HTTP client or share access to a given port, you can select the `Get shareable link` option. This generates a token-secured link that anyone with access to the link can use to access the specified port.
 
@@ -541,7 +541,7 @@ If you want to use an HTTP client or share access to a given port, you can selec
 
 SSH provides a powerful set of features that enables you to be more productive with your development tasks. You can easily set up a secure and passwordless SSH connection to a workspace by selecting `Open Tool -> SSH`. This will generate a secure setup command that can be run on any Linux or Mac machine to configure a passwordless & secure SSH connection to the workspace. Alternatively, you can also download the setup script and run it (instead of using the command).
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/ssh-access.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/ssh-access.png"/>
 
 > _The setup script only runs on Mac and Linux. Windows is currently not supported._
 
@@ -574,7 +574,7 @@ Port tunneling is quite useful when you have started any server-based tool withi
 - `5901`: VNC server.
 - `22`: SSH server.
 
-You can find port information on all the tools in the [supervisor configuration](https://github.com/khulnasoft/ml-workspace/blob/main/resources/supervisor/supervisord.conf).
+You can find port information on all the tools in the [supervisor configuration](https://github.com/khulnasoft/ml/blob/main/resources/supervisor/supervisord.conf).
 
 > 📖 _For more information about port tunneling/forwarding, we recommend [this guide](https://www.everythingcli.org/ssh-tunnelling-for-fun-and-profit-local-vs-remote/)._
 
@@ -659,7 +659,7 @@ remote_ikernel manage --add \
 
 You can use the remote_ikernel command line functionality to list (`remote_ikernel manage --show`) or delete (`remote_ikernel manage --delete <REMOTE_KERNEL_NAME>`) remote kernel connections.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/remote-dev-jupyter-kernel.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/remote-dev-jupyter-kernel.png"/>
 
 </details>
 
@@ -672,7 +672,7 @@ The Visual Studio Code [Remote - SSH](https://marketplace.visualstudio.com/item
 2. Run the SSH setup script of a selected workspace as explained in the [SSH Access](#ssh-access) section.
 3. Open the Remote-SSH panel in your local VS Code. All configured SSH connections should be automatically discovered. Just select any configured workspace connection you like to connect to as shown below:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/remote-dev-vscode.gif"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/remote-dev-vscode.gif"/>
 
 > 📖 _You can find additional features and information about the Remote SSH extension in [this guide](https://code.visualstudio.com/docs/remote/ssh)._
 
@@ -682,11 +682,11 @@ The Visual Studio Code [Remote - SSH](https://marketplace.visualstudio.com/item
 
 [Tensorboard](https://www.tensorflow.org/tensorboard) provides a suite of visualization tools to make it easier to understand, debug, and optimize your experiment runs. It includes logging features for scalar, histogram, model structure, embeddings, and text & image visualization. The workspace comes pre-installed with [jupyter_tensorboard extension](https://github.com/lspvic/jupyter_tensorboard) that integrates Tensorboard into the Jupyter interface with functionalities to start, manage, and stop instances. You can open a new instance for a valid logs directory, as shown below:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/tensorboard-open.png" />
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/tensorboard-open.png" />
 
 If you have opened a Tensorboard instance in a valid log directory, you will see the visualizations of your logged data:
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/tensorboard-dashboard.png" />
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/tensorboard-dashboard.png" />
 
 > _Tensorboard can be used in combination with many other ML frameworks besides Tensorflow. By using the [tensorboardX](https://github.com/lanpa/tensorboardX) library you can log basically from any python based library. Also, PyTorch has a direct Tensorboard integration as described [here](https://pytorch.org/docs/stable/tensorboard.html)._
 
@@ -703,11 +703,11 @@ The workspace provides two pre-installed web-based tools to help developers duri
 
 [Netdata](https://github.com/netdata/netdata) (`Open Tool -> Netdata`) is a real-time hardware and performance monitoring dashboard that visualize the processes and services on your Linux systems. It monitors metrics about CPU, GPU, memory, disks, networks, processes, and more.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/hardware-monitoring-netdata.png" />
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/hardware-monitoring-netdata.png" />
 
 [Glances](https://github.com/nicolargo/glances) (`Open Tool -> Glances`) is a web-based hardware monitoring dashboard as well and can be used as an alternative to Netdata.
 
-<img style="width: 100%" src="https://github.com/khulnasoft/ml-workspace/raw/main/docs/images/features/hardware-monitoring-glances.png"/>
+<img style="width: 100%" src="https://github.com/khulnasoft/ml/raw/main/docs/images/features/hardware-monitoring-glances.png"/>
 
 > _Netdata and Glances will show you the hardware statistics for the entire machine on which the workspace container is running._
 
@@ -724,10 +724,10 @@ To run Python code as a job, you need to provide a path or URL to a code directo
 
 #### Run code from version control system
 
-You can execute code directly from Git, Mercurial, Subversion, or Bazaar by using the pip-vcs format as described in [this guide](https://pip.pypa.io/en/stable/reference/pip_install/#vcs-support). For example, to execute code from a [subdirectory](https://github.com/khulnasoft/ml-workspace/tree/main/resources/tests/ml-job) of a git repository, just run:
+You can execute code directly from Git, Mercurial, Subversion, or Bazaar by using the pip-vcs format as described in [this guide](https://pip.pypa.io/en/stable/reference/pip_install/#vcs-support). For example, to execute code from a [subdirectory](https://github.com/khulnasoft/ml/tree/main/resources/tests/ml-job) of a git repository, just run:
 
 ```bash
-docker run --env EXECUTE_CODE="git+https://github.com/khulnasoft/ml-workspace.git#subdirectory=resources/tests/ml-job" khulnasoft/ml-workspace:0.13.2
+docker run --env EXECUTE_CODE="git+https://github.com/khulnasoft/ml.git#subdirectory=resources/tests/ml-job" khulnasoft/ml-workspace:0.13.2
 ```
 
 > 📖 _For additional information on how to specify branches, commits, or tags please refer to [this guide](https://pip.pypa.io/en/stable/reference/pip_install/#vcs-support)._
@@ -783,12 +783,12 @@ CMD ["python", "/resources/docker-entrypoint.py", "--code-only"]
 The workspace is pre-installed with many popular interpreters, data science libraries, and ubuntu packages:
 
 - **Interpreter:** Python 3.8 (Miniconda 3), NodeJS 14, Scala, Perl 5
-- **Python libraries:** Tensorflow, Keras, Pytorch, Sklearn, XGBoost, MXNet, Theano, and [many more](https://github.com/khulnasoft/ml-workspace/tree/main/resources/libraries)
+- **Python libraries:** Tensorflow, Keras, Pytorch, Sklearn, XGBoost, MXNet, Theano, and [many more](https://github.com/khulnasoft/ml/tree/main/resources/libraries)
 - **Package Manager:** `conda`, `pip`, `apt-get`, `npm`, `yarn`, `sdk`, `poetry`, `gdebi`...  
 
-The full list of installed tools can be found within the [Dockerfile](https://github.com/khulnasoft/ml-workspace/blob/main/Dockerfile).
+The full list of installed tools can be found within the [Dockerfile](https://github.com/khulnasoft/ml/blob/main/Dockerfile).
 
-> _For every minor version release, we run vulnerability, virus, and security checks within the workspace using [safety](https://pyup.io/safety/), [clamav](https://www.clamav.net/), [trivy](https://github.com/aquasecurity/trivy), and [snyk via docker scan](https://docs.docker.com/engine/scan/) to make sure that the workspace environment is as secure as possible. We are committed to fix and prevent all high- or critical-severity vulnerabilities. You can find some up-to-date reports [here](https://github.com/khulnasoft/ml-workspace/tree/main/resources/reports)._
+> _For every minor version release, we run vulnerability, virus, and security checks within the workspace using [safety](https://pyup.io/safety/), [clamav](https://www.clamav.net/), [trivy](https://github.com/aquasecurity/trivy), and [snyk via docker scan](https://docs.docker.com/engine/scan/) to make sure that the workspace environment is as secure as possible. We are committed to fix and prevent all high- or critical-severity vulnerabilities. You can find some up-to-date reports [here](https://github.com/khulnasoft/ml/tree/main/resources/reports)._
 
 ### Extensibility
 
@@ -799,7 +799,7 @@ The workspace provides a high degree of extensibility. Within the workspace, you
 - **JupyterLab:** `File -> New -> Terminal`
 - **VS Code:** `Terminal -> New Terminal`
 
-Additionally, pre-installed tools such as Jupyter, JupyterLab, and Visual Studio Code each provide their own rich ecosystem of extensions. The workspace also contains a [collection of installer scripts](https://github.com/khulnasoft/ml-workspace/tree/main/resources/tools) for many commonly used development tools or libraries (e.g., `PyCharm`, `Zeppelin`, `RStudio`, `Starspace`). You can find and execute all tool installers via `Open Tool -> Install Tool`. Those scripts can be also executed from the Desktop VNC (double-click on the script within the `Tools` folder on the Desktop VNC).
+Additionally, pre-installed tools such as Jupyter, JupyterLab, and Visual Studio Code each provide their own rich ecosystem of extensions. The workspace also contains a [collection of installer scripts](https://github.com/khulnasoft/ml/tree/main/resources/tools) for many commonly used development tools or libraries (e.g., `PyCharm`, `Zeppelin`, `RStudio`, `Starspace`). You can find and execute all tool installers via `Open Tool -> Install Tool`. Those scripts can be also executed from the Desktop VNC (double-click on the script within the `Tools` folder on the Desktop VNC).
 
 <details>
 <summary>Example (click to expand...)</summary>
@@ -841,7 +841,7 @@ RUN \
 
 Finally, use [docker build](https://docs.docker.com/engine/reference/commandline/build/) to build your customized Docker image.
 
-> 📖 _For a more comprehensive Dockerfile example, take a look at the [Dockerfile of the R-flavor](https://github.com/khulnasoft/ml-workspace/blob/main/r-flavor/Dockerfile)._
+> 📖 _For a more comprehensive Dockerfile example, take a look at the [Dockerfile of the R-flavor](https://github.com/khulnasoft/ml/blob/main/r-flavor/Dockerfile)._
 
 </details>
 
@@ -1070,7 +1070,7 @@ You can do this, but please be aware that this port is <b>not</b> protected by t
 
 <details>
 <summary><b>System and Tool Translations</b> (click to expand...)</summary>
-If you want to configure another language than English in your workspace and some tools are not translated properly, have a look <a href="https://github.com/khulnasoft/ml-workspace/issues/70#issuecomment-841863145">at this issue</a>. Try to comment out the 'exclude translations' line in `/etc/dpkg/dpkg.cfg.d/excludes` and re-install / configure the package.
+If you want to configure another language than English in your workspace and some tools are not translated properly, have a look <a href="https://github.com/khulnasoft/ml/issues/70#issuecomment-841863145">at this issue</a>. Try to comment out the 'exclude translations' line in `/etc/dpkg/dpkg.cfg.d/excludes` and re-install / configure the package.
 </details>
 
 ---
@@ -1095,7 +1095,7 @@ docker run --shm-size=2G khulnasoft/ml-workspace:0.13.2
 
 <summary><b>Multiprocessing code is unexpectedly slow </b> (click to expand...)</summary>
 
-In general, the performance of running code within Docker is [nearly identical](https://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cost-of-a-docker-container) compared to running it directly on the machine. However, in case you have limited the container's CPU quota (as explained in [this section](#limit-memory--cpu)), the container can still see the full count of CPU cores available on the machine and there is no technical way to prevent this. Many libraries and tools will use the full CPU count (e.g., via `os.cpu_count()`) to set the number of threads used for multiprocessing/-threading. This might cause the program to start more threads/processes than it can efficiently handle with the available CPU quota, which can tremendously slow down the overall performance. Therefore, it is important to set the available CPU count or the maximum number of threads explicitly to the configured CPU quota. The workspace provides capabilities to detect the number of available CPUs automatically, which are used to configure a variety of common libraries via environment variables such as `OMP_NUM_THREADS` or `MKL_NUM_THREADS`. It is also possible to explicitly set the number of available CPUs at container startup via the `MAX_NUM_THREADS` environment variable (see [configuration section](https://github.com/khulnasoft/ml-workspace#configuration-options)). The same environment variable can also be used to get the number of available CPUs at runtime.
+In general, the performance of running code within Docker is [nearly identical](https://stackoverflow.com/questions/21889053/what-is-the-runtime-performance-cost-of-a-docker-container) compared to running it directly on the machine. However, in case you have limited the container's CPU quota (as explained in [this section](#limit-memory--cpu)), the container can still see the full count of CPU cores available on the machine and there is no technical way to prevent this. Many libraries and tools will use the full CPU count (e.g., via `os.cpu_count()`) to set the number of threads used for multiprocessing/-threading. This might cause the program to start more threads/processes than it can efficiently handle with the available CPU quota, which can tremendously slow down the overall performance. Therefore, it is important to set the available CPU count or the maximum number of threads explicitly to the configured CPU quota. The workspace provides capabilities to detect the number of available CPUs automatically, which are used to configure a variety of common libraries via environment variables such as `OMP_NUM_THREADS` or `MKL_NUM_THREADS`. It is also possible to explicitly set the number of available CPUs at container startup via the `MAX_NUM_THREADS` environment variable (see [configuration section](https://github.com/khulnasoft/ml#configuration-options)). The same environment variable can also be used to get the number of available CPUs at runtime.
 
 Even though the automatic configuration capabilities of the workspace will fix a variety of inefficiencies, we still recommend configuring the number of available CPUs with all libraries explicitly. For example:
 
@@ -1143,7 +1143,7 @@ If you encounter the following error within the container logs when starting the
 exited: nginx (terminated by SIGILL (core dumped); not expected)
 ```
 
-The OpenResty/Nginx binary package used within the workspace requires to run on a CPU with `SSE4.2` support (see [this issue](https://github.com/openresty/openresty/issues/267#issuecomment-309296900)). Unfortunately, some older CPUs do not have support for `SSE4.2` and, therefore, will not be able to run the workspace container. On Linux, you can check if your CPU supports `SSE4.2` when looking into the `cat /proc/cpuinfo` flags section. If you encounter this problem, feel free to notify us by commenting on the following issue: [#30](https://github.com/khulnasoft/ml-workspace/issues/30).
+The OpenResty/Nginx binary package used within the workspace requires to run on a CPU with `SSE4.2` support (see [this issue](https://github.com/openresty/openresty/issues/267#issuecomment-309296900)). Unfortunately, some older CPUs do not have support for `SSE4.2` and, therefore, will not be able to run the workspace container. On Linux, you can check if your CPU supports `SSE4.2` when looking into the `cat /proc/cpuinfo` flags section. If you encounter this problem, feel free to notify us by commenting on the following issue: [#30](https://github.com/khulnasoft/ml/issues/30).
 
 </details>
 
@@ -1153,9 +1153,9 @@ The OpenResty/Nginx binary package used within the workspace requires to run on 
 
 ## Contribution
 
-- Pull requests are encouraged and always welcome. Read our [contribution guidelines](https://github.com/khulnasoft/ml-workspace/tree/main/CONTRIBUTING.md) and check out [help-wanted](https://github.com/khulnasoft/ml-workspace/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3A"help+wanted"+sort%3Areactions-%2B1-desc+) issues.
-- Submit Github issues for any [feature request and enhancement](https://github.com/khulnasoft/ml-workspace/issues/new?assignees=&labels=feature&template=02_feature-request.md&title=), [bugs](https://github.com/khulnasoft/ml-workspace/issues/new?assignees=&labels=bug&template=01_bug-report.md&title=), or [documentation](https://github.com/khulnasoft/ml-workspace/issues/new?assignees=&labels=documentation&template=03_documentation.md&title=) problems.
-- By participating in this project, you agree to abide by its [Code of Conduct](https://github.com/khulnasoft/ml-workspace/blob/main/.github/CODE_OF_CONDUCT.md).
+- Pull requests are encouraged and always welcome. Read our [contribution guidelines](https://github.com/khulnasoft/ml/tree/main/CONTRIBUTING.md) and check out [help-wanted](https://github.com/khulnasoft/ml/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+label%3A"help+wanted"+sort%3Areactions-%2B1-desc+) issues.
+- Submit Github issues for any [feature request and enhancement](https://github.com/khulnasoft/ml/issues/new?assignees=&labels=feature&template=02_feature-request.md&title=), [bugs](https://github.com/khulnasoft/ml/issues/new?assignees=&labels=bug&template=01_bug-report.md&title=), or [documentation](https://github.com/khulnasoft/ml/issues/new?assignees=&labels=documentation&template=03_documentation.md&title=) problems.
+- By participating in this project, you agree to abide by its [Code of Conduct](https://github.com/khulnasoft/ml/blob/main/.github/CODE_OF_CONDUCT.md).
 - The [development section](#development) below contains information on how to build and test the project after you have implemented some changes.
 
 ## Development
@@ -1180,7 +1180,7 @@ For additional script options:
 python build.py --help
 ```
 
-Refer to our [contribution guides](https://github.com/khulnasoft/ml-workspace/blob/main/CONTRIBUTING.md#development-instructions) for more detailed information on our build scripts and development process.
+Refer to our [contribution guides](https://github.com/khulnasoft/ml/blob/main/CONTRIBUTING.md#development-instructions) for more detailed information on our build scripts and development process.
 
 ---
 

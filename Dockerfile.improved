@@ -1,15 +1,15 @@
 # syntax=docker/dockerfile:1.4
 
 # =============================================================================
-# MULTI-STAGE BUILD: ML Space Application
+# MULTI-STAGE BUILD: KhulnaSoft ML Application
 # =============================================================================
 
 # Stage 1: Base system with common dependencies
 FROM ubuntu:22.04 AS base-system
 
-LABEL maintainer="ML Space Team <team@mlspace.com>"
+LABEL maintainer="KhulnaSoft ML <info@khulnasoft.com>"
 LABEL version="2.0.0"
-LABEL description="ML Space - Machine Learning Development Environment"
+LABEL description="A unified machine learning workspace by KhulnaSoft for datasets, experimentation, model development, training, evaluation, deployment, and MLOps."
 
 # Set environment variables for non-interactive installation
 ENV DEBIAN_FRONTEND=noninteractive \
@@ -284,8 +284,11 @@ ENTRYPOINT ["/tini", "-g", "--"]
 CMD ["/usr/local/bin/start.sh"]
 
 # Metadata
-LABEL org.opencontainers.image.title="ML Space"
-LABEL org.opencontainers.image.description="Complete machine learning development environment"
+LABEL org.opencontainers.image.name="KhulnaSoft ML"
+LABEL org.opencontainers.image.title="Machine Learning Workspace"
+LABEL org.opencontainers.image.description="A unified machine learning workspace by KhulnaSoft for datasets, experimentation, model development, training, evaluation, deployment, and MLOps."
+LABEL org.opencontainers.image.tagline="Build. Train. Evaluate. Deploy."
 LABEL org.opencontainers.image.version="2.0.0"
-LABEL org.opencontainers.image.authors="ML Space Team"
+LABEL org.opencontainers.image.authors="KhulnaSoft, Limited."
 LABEL org.opencontainers.image.licenses="MIT"
+LABEL org.opencontainers.image.tags="machine-learning, ai, data-science, jupyter, python, nodejs, mlops, docker"
